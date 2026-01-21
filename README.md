@@ -1,7 +1,7 @@
 # Quantum Computing Expertise Demonstration
 
 ## Overview
-This project demonstrates hands-on quantum computing expertise through the implementation of fundamental quantum algorithms from scratch. Created for a PhD application at Leiden University (Exploring the Limits of Quantum Computation), it showcases practical quantum computing skills without relying on external quantum libraries.
+This project demonstrates hands-on quantum computing expertise through the implementation of fundamental quantum algorithms from scratch, it showcases practical quantum computing skills without relying on external quantum libraries.
 
 ## Features
 - **Quantum State Simulator**: Custom implementation of quantum state representation and operations
